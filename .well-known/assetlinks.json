@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.polarisvirtualsolutions.polarisplay", "sha256_cert_fingerprints": ["C0:C1:08:65:58:67:11:76:2C:D8:CB:17:1D:25:24:68:A8:CD:E2:C4:D9:4E:84:6D:43:F9:D8:5F:E2:99:2A:3B"]}}]
